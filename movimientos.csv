@@ -1,0 +1,2 @@
+id,user_id,fecha,tipo,monto,descripcion,nombre
+15,3,2025-09-19,ingreso,50000,compra,NULL

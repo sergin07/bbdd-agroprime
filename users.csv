@@ -1,0 +1,4 @@
+id,name,email,username,password,saldo_actual
+1,sergio,sergitocp64@gmail.com,sergio,$5$rounds=535000$r6siYHZBmrzNFBIK$ukqBUgCmnwTe.lyr5nwu9jtVq1DEa9kll9FfZbMtIg3,1680000
+2,israel,ag-israel20@hotmail.com,isra,$5$rounds=535000$efuogb4AU7B1yKnA$EEMey/8/k/KdaK7uEnQbeK/xkrxN.3HWsNZjiv0oXSA,5000000
+3,EZE,EZEQUIELROJAS1978@gmail.com,EZE123,$5$rounds=535000$D6N7aT.oUmCrXB0/$2KYuCDEx4NN7gGmjJdnK8S6fTOPZ/jsiUQgXMb3Oay6,NULL
